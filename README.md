@@ -18,6 +18,6 @@ curl -X GET http://localhost:3000/api/users \
 
 # Update user status
 curl -X PATCH http://localhost:3000/api/users/USER_ID/status \
-  -H "Authorization: Bearer YOUR_TOKEN" \
+  -H "Authorization: Bearer OUR_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"status":"inactive"}'
